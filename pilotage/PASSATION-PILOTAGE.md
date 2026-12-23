@@ -1,5 +1,7 @@
 # PASSATION-PILOTAGE — Atelier partagé
 
+Pilotage en cours : v1, ouvert le 23/12/2026
+
 - Mise à jour par la conversation de démarrage le 23/12/2026, pour la passation vers la v1.
 - Les règles stables sont dans `pilotage/METHODE-PILOTAGE.md`, à lire en entier d'abord.
 - Message d'ouverture de la conversation de pilotage suivante, à coller tel quel (remplacer NN) :
