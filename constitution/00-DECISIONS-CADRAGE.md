@@ -30,7 +30,16 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 - Le frère donne les cours et encadre les débutants.
 - Personne n'utilise l'atelier sans la présence du frère.
 - Ouverture le samedi ; les soirs restent à voir.
-- Les bureaux comprennent une salle louable comme studio de musique, accessible sans les deux frères (accès des portes commandé à distance).
+- Les bureaux comprennent une salle de répétition louable à de petits groupes (pas d'enregistrement), accessible sans les deux frères (accès des portes commandé à distance).
+
+## Thème 2 : ce que l'atelier vend (23/12/2026)
+
+- Offres retenues : accès à l'atelier à l'heure ou par abonnement ; cours et stages ; poste à l'année pour un artisan avec stockage ; fabrications ou découpes pour des clients ; salle de répétition ; privatisation pour des entreprises.
+- Exclu : la location de bureaux ou de la mezzanine.
+- La cohabitation entre la salle de répétition et l'atelier est réglée.
+- Disponibilité du frère au départ : le samedi et deux soirs par semaine.
+- La mezzanine sert au stockage des deux frères ; les bureaux comprennent leurs bureaux, une cuisine partagée, une douche et des toilettes.
+- Forme juridique : pas tranchée maintenant ; association et société seront comparées avec des chiffres.
 
 ## Points non tranchés
 
