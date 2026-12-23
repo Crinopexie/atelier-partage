@@ -24,6 +24,14 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 - Lieu : Breteil, près de Rennes.
 - Matériel présent : électroportatif, scie sur table DeWalt, dégauchisseuse-raboteuse DeWalt, défonceuse Triton sous table, scie radiale DeWalt DWS780, aspirateur de chantier Fein, compresseur triphasé 500 L (sans réseau d'air), CNC faite maison peu fonctionnelle. Ni aspiration centralisée ni filtration d'air.
 
+## Thème 1, suite : rôles et limites (23/12/2026)
+
+- La SARL peut continuer à utiliser l'atelier et participer au loyer.
+- Le frère donne les cours et encadre les débutants.
+- Personne n'utilise l'atelier sans la présence du frère.
+- Ouverture le samedi ; les soirs restent à voir.
+- Les bureaux comprennent une salle louable comme studio de musique, accessible sans les deux frères (accès des portes commandé à distance).
+
 ## Points non tranchés
 
 - Plafond d'investissement personnel : l'utilisateur doit faire le point.
