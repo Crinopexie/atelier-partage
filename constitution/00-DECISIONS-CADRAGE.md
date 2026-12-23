@@ -12,7 +12,8 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 - L'idée : un atelier partagé (AP) pour particuliers et professionnels, avec des machines à bois de base (dégauchisseuse, raboteuse, scie à format, toupie) et des cours.
 - Le but : garder l'atelier et créer un emploi fixe qui donne un revenu au frère de l'utilisateur.
 - Salaire visé : 1 700 € net par mois, idéalement d'ici fin 2027. La date est indicative : ce qui compte est que le projet soit viable ; les deux frères ont des économies.
-- Critère « on continue » en juin 2027 : des preuves (inscriptions avec acompte, premiers cours vendus, artisans engagés) et le loyer (1 680 € TTC par mois) en bonne partie couvert. Fin 2027 : loyer et salaire couverts.
+- Critère « on continue » en juin 2027 : au moins la moitié du loyer (840 € sur 1 680 € TTC par mois) prise en charge, par des recettes encaissées ou signées de clients extérieurs (la SARL ne compte pas) ; cela justifie de reprendre un bail. Fin 2027, objectif : loyer et salaire couverts.
+- Le frère ne doit jamais se retrouver sans revenu : il continue à poser des cuisines à côté tant que l'atelier ne le fait pas vivre.
 - Le métal (éventuel pôle) n'est pas prioritaire.
 - Le livrable : un business plan avec un plan d'action et le pilotage de la mise en place. Les axes attendus : définition du projet, étude de marché, étapes d'un business plan, financement des machines, aménagement de l'atelier, et ceux qu'on découvrira.
 - L'utilisateur décide ; il est en soutien du projet.
@@ -43,10 +44,10 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 ### 06. Fonctionnement
 
-- Personne n'utilise l'atelier sans la présence du frère (la salle de répétition n'est pas concernée).
+- Aucun client, artisan compris, n'utilise l'atelier sans la présence du frère (la salle de répétition n'est pas concernée). L'utilisateur, lui, peut l'utiliser sans son frère.
 - Le frère donne les cours et encadre les débutants.
 - Disponibilité du frère au départ : le samedi et deux soirs par semaine.
-- Le frère pose aujourd'hui des cuisines ; il garde son activité dans la SARL tant que l'AP ne demande pas un temps plein, puis bascule à 100 % sur l'AP si le projet fonctionne.
+- Le frère pose aujourd'hui des cuisines. Il passe à l'atelier par paliers : deux jours par semaine si juin est concluant, puis à plein temps quand les recettes couvrent le loyer et la moitié de son coût. Les deux frères complètent son revenu six mois au plus ; il garde de la pose à côté autant que nécessaire.
 - La SARL peut continuer à utiliser l'atelier et participer au loyer.
 
 ## Bloc D : Structure et argent

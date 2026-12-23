@@ -17,3 +17,7 @@
 ## E0003
 
 [23/12/2026] — PLAN — Audit du cadrage par un agent séparé (15 constats) : dépendances, chaîne critique, calendrier et points à traiter corrigés ; questions de fond posées à l'utilisateur.
+
+## E0004
+
+[23/12/2026] — CADRAGE — Réponses après audit : passage du frère par paliers, présence obligatoire sauf pour l'utilisateur, critère de juin à la moitié du loyer.

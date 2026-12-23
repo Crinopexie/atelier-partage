@@ -4,7 +4,7 @@ Consignes chargées à chaque session ouverte dans ce dépôt. Elles résument, 
 
 ## Le projet
 
-Atelier partagé : un business plan et un plan d'action pour créer un atelier partagé (menuiserie, peut-être métal) qui fasse vivre un poste fixe, pour le porteur du projet. Le travail se fait en français, par conversations dédiées, sous la coordination d'une conversation de pilotage.
+Atelier partagé : un business plan et un plan d'action pour créer un atelier partagé (menuiserie, peut-être métal) qui fasse vivre un poste fixe, pour le frère de l'utilisateur. Le travail se fait en français, par conversations dédiées, sous la coordination d'une conversation de pilotage.
 
 ## Arborescence
 
