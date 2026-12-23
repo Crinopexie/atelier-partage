@@ -82,8 +82,8 @@ Tarifs tels qu'ils sont publiés. Aucune de ces sources ne dit s'ils sont HT ou 
 
 | Nom et lieu | Trajet | Offre | Tarif publié | Public | Source |
 |---|---|---|---|---|---|
-| Comme un établi, Rennes | environ 30 min | Coopérative ouverte en septembre 2020, 1 200 m² : établis, grosses machines, boxes de stockage | En 2020 : 290 à 450 € par mois pour un artisan, box 130 € par mois en plus ; 60 à 80 € par mois annoncés pour les bricoleurs | Artisans ; ouverture aux particuliers envisagée pour 2021 | https://reporterre.net/Dans-un-atelier-rennais-des-artisans-partagent-machines-et-convivialite (30/11/2020) ; https://www.breizh-info.com/2021/01/14/157242/rennes-comme-un-etabli-lespace-de-coworking-pour-artisans-independants-et-createurs/ (14/01/2021) |
-| Culture manuelle et technique, Ferme de la Harpe, Rennes | environ 25 min | Séances « Bois du lundi », une fois par mois, de 18 h 30 à 21 h ; cycle de cinq séances ; stages de week-end | De 0 à 40 € ou de 0 à 50 € la séance ; de 0 à 200 € le cycle ; adhésion 10 € par an | Adultes, débutants compris ; jeunes à d'autres créneaux | https://www.helloasso.com/associations/culture-manuelle-et-technique/evenements/cycle-d-ateliers-bois-du-lundi |
+| Comme un établi, 5 rue Bahon Rault, Rennes | environ 30 min | En activité. Coopérative ouverte en 2020 dans un ancien garage : 25 artisans et structures en 2026 ; 1 600 m² selon les sources les plus récentes (1 200 m² en 2020 et 2022). Machines pour le bois, le métal et le textile, établis, boxes d'environ 15 m², cours et stages, accueil d'entreprises jusqu'à 100 personnes (séminaires, ateliers de fabrication) | Tarifs de 2020 : 290 à 450 € pour un artisan et 130 € de plus pour un box (période non précisée, sans doute par mois) ; 60 à 80 € par mois annoncés pour les bricoleurs. Tarifs actuels non trouvés | Professionnels, du lundi au vendredi de 8 h 30 à 18 h 30 ; particuliers, le samedi et deux soirs par semaine (en 2022) ; entreprises | https://observatoire.francetierslieux.fr/tiers-lieux-et-fabrication-locale-ou-en-est-on/ (01/09/2026) ; https://www.commeunetabli.fr/ ; https://www.rennes-congres.fr/lieu/comme-un-etabli/ ; https://tag.bzh/projet/tag35/comme-un-etabli ; https://observatoire.francetierslieux.fr/atelier-fabrication-partagee/ (28/02/2022) ; https://reporterre.net/Dans-un-atelier-rennais-des-artisans-partagent-machines-et-convivialite (30/11/2020, tarifs) |
+| Culture manuelle et technique, Ferme de la Harpe, Rennes | environ 25 min | Séances « Bois du lundi », une fois par mois, de 18 h 30 à 21 h ; cycle de six ateliers, dont cinq au choix ; stages de week-end | De 0 à 40 € ou de 0 à 50 € la séance ; de 0 à 200 € le cycle (cinq ateliers) ; adhésion 10 € par an | Adultes, débutants compris ; jeunes à d'autres créneaux | https://www.helloasso.com/associations/culture-manuelle-et-technique/evenements/cycle-d-ateliers-bois-du-lundi |
 | Atelier solidaire de Maurepas (Compagnons Bâtisseurs), Rennes | environ 30 min | Menuiserie et bricolage, certains mercredis de 9 h 30 à 16 h 30, de juillet à décembre 2026 | Gratuit | Tous niveaux | https://unidivers.fr/event/ateliers-bricolage-et-menuiserie-atelier-solidaire-rennes-2026-07-08t093000-0000200/ |
 
 #### Ailleurs
@@ -97,15 +97,17 @@ Tarifs tels qu'ils sont publiés. Aucune de ces sources ne dit s'ils sont HT ou 
 
 #### Ce qu'on en tire
 
-- **Une offre proche a ouvert à Rennes pour les artisans.** Comme un établi vise les mêmes professionnels. Les informations trouvées datent de 2020 et 2021 : son activité actuelle est à vérifier. C'est la première visite à demander : tarifs actuels, remplissage, ouverture ou non aux particuliers.
+- **Un concurrent actif couvre presque toutes les offres envisagées.** Comme un établi s'adresse aux artisans, aux particuliers et aux entreprises, et propose des cours et des stages. En 2022, il recevait les particuliers le samedi et deux soirs par semaine, soit le même rythme que celui prévu ici au départ.
+- **Une demande d'artisans existe à Rennes.** Ce lieu annonçait 22 artisans en 2022, puis 25 artisans et structures en 2026. C'est un signe favorable, mais il ne prouve rien pour Breteil : le lieu, la taille et l'accès ne sont pas les mêmes.
+- **Ses conditions ne sont pas celles du projet.** En 2022, il occupait un bâtiment de la ville de Rennes, avec un bail précaire de sept ans reconductible. En 2026, un de ses fondateurs conseille de varier le plus possible les activités et les sources d'aide. Il reste à savoir ce que ses recettes couvrent sans aide.
 - **Les cours du soir pour débutants existent à Rennes à bas prix, ou gratuitement.** L'atelier partagé devra se distinguer autrement que par le prix : machines, place, encadrement, proximité (hypothèse).
 - **Rien n'a été trouvé à l'ouest de Rennes**, autour de Montfort-sur-Meu, par une recherche en ligne limitée. C'est peut-être une place à prendre, ou le signe d'une demande faible : l'enquête doit trancher.
-- **Un même lieu peut recevoir les deux publics**, comme Share-Wood en 2019, mais sur une surface bien plus grande que les 250 m² de l'atelier.
+- **Un même lieu peut recevoir les deux publics**, comme Comme un établi à Rennes et Share-Wood à Marseille en 2019, mais sur une surface bien plus grande que les 250 m² de l'atelier. À Rennes, les horaires des deux publics sont séparés : la semaine en journée pour les professionnels, le samedi et des soirs pour les particuliers.
 - **Avoir beaucoup d'abonnés ne suffit pas.** TechShop en avait 9 000 et a fermé. L'exemple est lointain et d'une autre taille ; il invite surtout à interroger les ateliers sur ce qui leur coûte.
 
 Non trouvé, à demander pendant l'enquête :
 
-- l'activité et les tarifs actuels de Comme un établi ;
+- les tarifs actuels de Comme un établi, son remplissage et ses horaires actuels pour les particuliers (son site a une page d'accès pour chaque public, à consulter avant la visite) ;
 - un tarif à l'heure pour l'accès à un atelier bois ;
 - un stage de menuiserie sur machines, avec son prix, dans la zone ;
 - un prix de découpe ou de pose de chants à façon autour de Rennes ;
@@ -210,7 +212,7 @@ Durée : 30 minutes, au téléphone ou sur place. On laisse parler, et on ne cit
 > 5. Quelles machines vous seraient indispensables pour venir travailler dans un atelier partagé ? Et lesquelles seraient seulement utiles ? (Après la réponse : et une plaqueuse de chants ? et une scie à panneaux verticale ?)
 > 6. De quoi auriez-vous besoin : utiliser une machine de temps en temps, commander une découpe, ou un emplacement à l'année avec stockage ?
 > 7. À quel rythme, et à quels moments ? Si l'atelier n'était ouvert que le samedi et deux soirs par semaine, viendriez-vous quand même ?
-> 8. À Rennes, en 2020, une place dans un atelier partagé était annoncée entre 290 et 450 € par mois, et un box de stockage 130 € par mois en plus. C'est un exemple, pas notre tarif. Qu'en pensez-vous ? Pour l'usage que vous venez de décrire, quel montant hors taxes accepteriez-vous ?
+> 8. À Rennes, en 2020, une place dans un atelier partagé était annoncée entre 290 et 450 €, et un box 130 € en plus (période non précisée, sans doute par mois). C'est un exemple, pas notre tarif. Qu'en pensez-vous ? Pour l'usage que vous venez de décrire, quel montant hors taxes accepteriez-vous ?
 > 9. Qu'est-ce qui vous empêcherait de venir ? (assurance, trajet, confidentialité, qualité des machines, présence d'autres personnes…)
 > 10. Facultatif : auriez-vous un besoin en métal ?
 > 11. Si le projet avance, accepteriez-vous un second rendez-vous pour en parler concrètement ?
@@ -228,6 +230,14 @@ Message de prise de contact, par courriel ou par téléphone :
 > [prénom, téléphone]
 
 Avec un atelier de la même zone, on dit dès le début que les deux lieux pourraient avoir des clients en commun, et on demande s'il existe des besoins qu'il ne couvre pas.
+
+À Comme un établi, première visite à demander, poser aussi ces questions :
+
+- Quels sont vos tarifs actuels pour un artisan, un box, un particulier et une entreprise ?
+- Reste-t-il des places, ou y a-t-il une liste d'attente ? Refusez-vous des demandes, et lesquelles ?
+- D'où viennent vos artisans et vos particuliers ? Certains viennent-ils de l'ouest de Rennes ?
+- Combien de particuliers viennent le samedi et le soir, et les stages se remplissent-ils ?
+- Quelle part de vos recettes vient des artisans, des particuliers, des entreprises et des aides ?
 
 > 1. Comment votre atelier a-t-il commencé, et avec quelle surface ?
 > 2. Qui vient réellement : particuliers ou professionnels ? Qui rapporte le plus ? Qui prend le plus de temps ?
@@ -288,7 +298,7 @@ Si aucun seuil n'est atteint, ou s'il y a trop peu de réponses, aucun public n'
 
 - Le choix entre particuliers et professionnels n'est pas fait : l'enquête doit l'éclairer.
 - Les deux publics n'ont ni les mêmes machines, ni les mêmes horaires, ni le même poids par client. Au départ, les horaires du frère conviennent mieux aux particuliers.
-- Une offre proche a ouvert à Rennes en 2020 pour les artisans, et des cours peu chers ou gratuits y existent pour les débutants. Rien n'a été trouvé à l'ouest de Rennes.
+- Un concurrent actif, Comme un établi, reçoit à Rennes artisans, particuliers et entreprises. Il montre qu'une demande d'artisans existe à Rennes, sans rien prouver pour Breteil. Des cours peu chers ou gratuits y existent aussi pour les débutants. Rien n'a été trouvé à l'ouest de Rennes.
 - L'enquête tient en 48 heures : 60 questionnaires, 12 entretiens de professionnels, 2 visites et 4 appels d'ateliers (objectifs).
 - Les seuils orientent le choix ; seules des recettes encaissées ou signées prouveront la demande.
 
