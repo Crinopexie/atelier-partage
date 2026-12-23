@@ -266,7 +266,7 @@ Avec un atelier de la même zone, on dit dès le début que les deux lieux pourr
 
 Une intention déclarée ne vaut pas une recette. Les seuils servent à choisir vers qui se tourner ; ils ne prouvent pas que le critère de juin 2027 (REG-01-01) sera atteint. Cette preuve viendra de recettes encaissées ou signées.
 
-Fourchettes testées dans l'enquête (hypothèses, tirées des tarifs relevés en 2.3) :
+Fourchettes testées dans l'enquête (hypothèses, tirées des tarifs relevés en 2.3, sauf la borne basse de l'emplacement à l'année, fixée plus bas) :
 
 | Offre | Borne basse | Borne haute | D'où vient la fourchette |
 |---|---|---|---|
@@ -274,10 +274,10 @@ Fourchettes testées dans l'enquête (hypothèses, tirées des tarifs relevés e
 | Demi-journée à l'atelier, particulier | 19 € TTC | 29 € TTC | Comme un établi : carnet de 10 ; à l'unité |
 | Accès mensuel, particulier | 45 € TTC par mois | 70 € TTC par mois | Share-Wood en 2019 (taxe non précisée) ; Comme un établi |
 | Demi-journée avec machines, professionnel | 43,50 € HT | — | Comme un établi : carnet de 10 |
-| Emplacement d'artisan à l'année, avec machines et stockage | 420 € HT par mois | 590 € HT par mois | Comme un établi : sans box ; avec le plus grand box |
+| Emplacement d'artisan à l'année, avec machines et stockage | 300 € HT par mois | 590 € HT par mois | Borne basse sous le prix de Rennes (Comme un établi, 420 € HT par mois sans box), parce que Breteil est moins central et que l'atelier sera moins équipé au départ ; borne haute : Comme un établi, avec le plus grand box |
 | Découpe ou fabrication commandée | Pas de fourchette testée | — | Aucun tarif trouvé |
 
-Un prix est « dans la fourchette testée ou au-dessus » dès qu'il atteint la borne basse de l'offre.
+Un prix est « dans la fourchette testée ou au-dessus » dès qu'il atteint la borne basse de l'offre. Le plancher de 300 € HT par mois mesure un intérêt ; ce n'est pas un tarif (prix : traités en section 03).
 
 - **REG-02-01 — Réponse favorable.** Une réponse est favorable si la personne remplit quatre conditions : elle est de la zone ; elle choisit une offre précise ; elle viendrait au moins quelques fois par an ; elle juge acceptable un prix situé dans les fourchettes testées ou au-dessus ou, pour une offre sans fourchette testée, elle indique un montant qu'elle paierait. La SARL, la famille et les amis proches ne sont pas comptés.
 - **REG-02-02 — Seuil pour les particuliers.** Les particuliers sont retenus si, sur au moins 40 questionnaires de la zone, 30 % au moins sont favorables, soit 12 sur 40, et si les deux tiers au moins de ces réponses favorables acceptent le samedi ou un soir de semaine.
