@@ -12,7 +12,7 @@ Tu es la conversation de pilotage du projet Atelier partagé, version vNN. Tu ne
 
 ## 1. Où tout se trouve
 
-- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0007. Aucune RV ; signalements ouverts : G001 à G004 (sections 06, 08, 11, 12).
+- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0007. RV-01 (permanences par des adhérents, non bloquante) ; signalements ouverts : G001 à G007.
 - Briefs en cours : aucun.
 
 ## 2. Où en est le projet
