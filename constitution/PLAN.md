@@ -36,28 +36,40 @@ Du plus général au plus concret. Une règle n'est écrite qu'une fois, dans la
 
 | N° | Section | Contenu (thèmes, pas valeurs) | Dépend de |
 |---|---|---|---|
-| 07 | Statut juridique | comparaison association et société, salariat ou rémunération du frère, reprise du bail | 03, 06 |
-| 08 | Prévisionnel | investissements, charges, recettes, seuil à atteindre, trésorerie, scénarios | 03, 05, 06, 07 |
+| 07 | Statut juridique | comparaison association et société, salariat ou rémunération du frère, reprise du bail | 01, 03, 04, 06 |
+| 08 | Prévisionnel | investissements, charges, recettes, seuil à atteindre, trésorerie, scénarios | 01, 02, 03, 04, 05, 06, 07 |
 | 09 | Financement | apport personnel et plafond, prêts, aides, financement participatif | 07, 08 |
 
 ## Bloc Z : Mise en œuvre
 
 | N° | Section | Contenu (thèmes, pas valeurs) | Dépend de |
 |---|---|---|---|
-| 10 | Premiers clients | communication, partenaires, préinscriptions et acomptes | 02, 03, 06 |
-| 11 | Plan d'action | étapes, responsables, échéances jusqu'à juin 2027 puis fin 2027, points de décision, suivi | 04, 05, 07, 09, 10 |
-| 12 | Dossier final | business plan à présenter à une banque ou à un partenaire | 01, 02, 03, 07, 08, 09, 11 |
+| 10 | Premiers clients | communication, partenaires, préinscriptions et acomptes | 02, 03, 04, 06, 07 |
+| 11 | Plan d'action | étapes, responsables, échéances jusqu'à juin 2027 puis fin 2027, points de décision, suivi | 01, 04, 05, 06, 07, 08, 09, 10 |
+| 12 | Dossier final | business plan à présenter à une banque ou à un partenaire | 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11 |
 
 ## Chaîne critique
 
-02 → 03 → 05 → 06 → 07 → 08 → 09 → 11 → 12 : à rédiger avec le plus de soin. L'étude de marché se lance dès janvier 2027.
+01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12. Le plus de soin pour 02, 03, 04, 07, 08 et 10.
+
+La section 12 reprend les autres en synthèse, sans règle nouvelle (exception à « une règle n'est écrite qu'une fois »).
+
+## Calendrier de travail (indicatif, 2027)
+
+- Janvier-février : enquête de terrain, premiers contacts (assureur, mairie, comptable).
+- Mars : offres, règles à respecter, choix du statut.
+- Avril : ouverture des préinscriptions.
+- Mai-juin : premiers cours et bilan, puis décision « on continue ».
 
 ## Points à traiter lors de la rédaction
 
-| Section | Point non tranché |
+| Section | Point à traiter |
 |---|---|
 | 02 | Clients prioritaires : particuliers ou professionnels |
-| 06 | Ouverture en soirée |
-| 07 | Forme juridique |
+| 03 | Prix et volumes en hypothèses (bas, moyen, haut), testés par la 08 ; un écart rouvre la 03 |
+| 04 | Conditions minimales pour accueillir un premier client, et leur coût (avis de l'assureur dès janvier) |
+| 05 | Deux niveaux d'équipement (minimum, complet) ; stockage de l'artisan ; toilettes pour la salle de répétition sans passer par les bureaux privés |
+| 06 | Semaine type ; règle en cas d'absence du frère ; soirées au-delà des deux soirs de départ |
+| 07 | Forme juridique, comparée sur un cas type chiffré (loyer, coût de l'emploi, TVA, impôts) |
 | 09 | Plafond d'investissement personnel |
 | 11 | Place d'un éventuel pôle métal |

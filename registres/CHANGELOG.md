@@ -13,3 +13,7 @@
 ## E0002
 
 [23/12/2026] — CADRAGE — Décisions de cadrage et plan en 13 sections (00 à 12) acceptés par l'utilisateur ; audit à faire.
+
+## E0003
+
+[23/12/2026] — PLAN — Audit du cadrage par un agent séparé (15 constats) : dépendances, chaîne critique, calendrier et points à traiter corrigés ; questions de fond posées à l'utilisateur.

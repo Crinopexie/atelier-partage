@@ -10,7 +10,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 - Point de départ : l'association, créée pour un projet de menuiserie de Tiny Houses qui n'a pas abouti, loue une cellule d'activité de 300 m² au sol (environ 50 m² de bureaux, 250 m² d'atelier) plus 75 m² de mezzanine, à Breteil, près de Rennes.
 - L'idée : un atelier partagé (AP) pour particuliers et professionnels, avec des machines à bois de base (dégauchisseuse, raboteuse, scie à format, toupie) et des cours.
-- Le but : garder l'atelier et créer un poste fixe qui donne un revenu au frère de l'utilisateur.
+- Le but : garder l'atelier et créer un emploi fixe qui donne un revenu au frère de l'utilisateur.
 - Salaire visé : 1 700 € net par mois, idéalement d'ici fin 2027. La date est indicative : ce qui compte est que le projet soit viable ; les deux frères ont des économies.
 - Critère « on continue » en juin 2027 : des preuves (inscriptions avec acompte, premiers cours vendus, artisans engagés) et le loyer (1 680 € TTC par mois) en bonne partie couvert. Fin 2027 : loyer et salaire couverts.
 - Le métal (éventuel pôle) n'est pas prioritaire.
@@ -26,7 +26,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 ### 03. Offres et tarifs
 
-- Offres retenues : accès à l'atelier à l'heure ou par abonnement ; cours et stages ; poste à l'année pour un artisan avec stockage ; fabrications ou découpes pour des clients ; salle de répétition ; privatisation pour des entreprises.
+- Offres retenues : accès à l'atelier à l'heure ou par abonnement ; cours et stages ; emplacement d'artisan à l'année avec stockage ; fabrications ou découpes pour des clients ; salle de répétition ; privatisation pour des entreprises.
 - Exclu : la location de bureaux ou de la mezzanine.
 
 ## Bloc C : Lieu et fonctionnement
@@ -62,7 +62,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 ## Points non tranchés
 
-- 06 : ouverture en soirée, au-delà des deux soirs de disponibilité envisagés.
+- 06 : soirées au-delà des deux soirs de départ.
 - 07 : forme juridique.
 - 09 : plafond d'investissement personnel (l'utilisateur doit faire le point).
 - 11 : place d'un éventuel pôle métal.
