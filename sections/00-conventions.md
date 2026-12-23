@@ -3,7 +3,7 @@
 - **Section** : 00
 - **Titre** : Conventions du document
 - **Fichier** : 00-conventions.md
-- **Version** : 0.1
+- **Version** : 1.0
 - **Statut** : EN COURS
 - **Date de validation** : —
 - **Dépend de** : —
@@ -11,129 +11,173 @@
 - **Invariants référencés** : aucun
 - **Points ouverts traités** : aucun
 
-<!-- MODÈLE : premier livrable du projet. À adapter à l'étape 4 de DEMARRAGE.md, puis à valider. Retirer ce commentaire. Les passages entre crochets sont à remplacer ou à supprimer selon le projet (voir ADAPTER.md). -->
-
 ## 1. Objet
 
-Ce document fixe les conventions communes à toutes les sections de Atelier partagé : qui fait foi, rédaction, versions, en-tête, statuts, dépendances, structures obligatoires, identifiants, critères d'acceptation et jeu de référence.
+Ce document fixe la manière d'écrire commune à toutes les sections de Atelier partagé. Il ne décide rien sur le fond.
 
 ## 2. Conventions
 
 ### 2.1 Qui fait foi
 
-1. Pendant la rédaction : `constitution/00-DECISIONS-CADRAGE.md` pour le fond, `constitution/PLAN.md` pour la méthode (découpage, structures, propagation).
+1. Pendant la rédaction : `constitution/00-DECISIONS-CADRAGE.md` pour le fond, `constitution/PLAN.md` pour le découpage et les dépendances, le présent document pour les conventions d'écriture.
 2. Le texte des sections fait foi devant tout fichier de `generes/`, qui ne sert qu'au repérage.
 3. Une fois le projet livré, ses sections sont la seule référence.
 
 ### 2.2 Rédaction
 
 1. En français, phrases courtes, sous-titres clairs ; chaque paragraphe sur une seule ligne, séparé du suivant par une ligne vide ; de vraies listes ; un tableau seulement quand il sert.
-2. Une règle n'est écrite qu'une fois, dans la section qui la porte ; les autres y renvoient.
-3. Vocabulaire : celui du glossaire (section [05]) ; un mot, un sens.
-4. [Projet logiciel : valeurs monétaires en entiers de la plus petite unité, jamais en nombre à virgule ; types explicites.]
+2. Une règle n'est écrite qu'une fois, dans la section qui la porte ; les autres y renvoient. Seule la section 12 les reprend en synthèse, sans règle nouvelle.
+3. Les personnes sont désignées par leur rôle, jamais par leur nom.
+4. Les mots sont ceux de la convention 2.3 ; un mot, un sens.
 
-### 2.3 Noms de fichiers
+Tout montant s'écrit ainsi :
+
+- en euros, sous la forme « 1 000 € » ;
+- avec « HT » ou « TTC » pour un prix, une charge ou une recette ; « sans TVA » si la taxe ne s'applique pas ;
+- avec « net », « brut » ou « coût complet » pour une rémunération ;
+- avec sa période ou son unité : « par mois », « par an », « de l'heure », « en une fois ».
+
+Tout chiffre dit sa nature :
+
+| Nature | Sens | Écriture |
+|---|---|---|
+| Donnée constatée | Relevée sur un fait vérifiable (bail, facture, devis, tarif affiché, réponse d'enquête). | Suivie de sa source et de sa date. |
+| Hypothèse | Supposée pour calculer, pas encore vérifiée. | Suivie de « (hypothèse) », ou placée dans une colonne ainsi nommée ; « basse », « moyenne », « haute » s'il y en a plusieurs. |
+| Objectif | Valeur que le projet veut atteindre. | Précédée ou suivie de « objectif ». |
+
+Une hypothèse ne devient une donnée constatée que lorsqu'une source la confirme.
+
+### 2.3 Mots employés
+
+| Mot | Définition | Ne pas employer |
+|---|---|---|
+| Atelier partagé (AP) | L'activité que le projet crée : toutes les offres réunies. | fablab, coworking |
+| Atelier | La partie du local où sont les machines. | — |
+| Local | La cellule d'activité louée en entier : bureaux, atelier et mezzanine. | atelier (pour l'ensemble) |
+| Structure qui porte l'atelier | L'entité juridique qui facturera les activités de l'atelier partagé, quelle que soit sa forme. | la société, l'association (tant que la forme n'est pas choisie) |
+| Association | L'association existante, locataire du local. Une autre s'écrit « nouvelle association ». | — |
+| SARL | La SARL de menuiserie existante des deux frères. | la SARL (pour la structure qui porte l'atelier) |
+| Le frère | La personne que l'atelier partagé doit faire vivre, qui y donne les cours et encadre les débutants. | le gérant, le salarié, le moniteur |
+| L'utilisateur | L'autre frère, qui décide du projet et le soutient. | utilisateur (pour une personne qui se sert de l'atelier) |
+| Client | Personne ou organisation qui paie une prestation de la structure qui porte l'atelier. Un « client extérieur » n'est jamais la SARL. | usager, membre, adhérent (sauf adhésion à une association) |
+| Particulier | Client qui vient à titre personnel. | amateur |
+| Professionnel | Client qui vient pour son activité. | pro |
+| Artisan à l'année | Professionnel qui prend un emplacement d'artisan à l'année, avec stockage. | artisan (seul), locataire, résident |
+| Salle de répétition | La salle de la partie bureaux louable à des groupes de musique, sans enregistrement. | studio |
+
+### 2.4 Noms de fichiers
 
 `sections/NN-titre-court.md`, numéro sur deux chiffres, nom donné par `registres/NOMS-FICHIERS.md`.
 
-### 2.4 Versions et journal
+### 2.5 Versions et journal
 
 1. Chaque section porte une version `X.Y` ; la première version soumise à validation est la 1.0.
-2. `Y` augmente pour une correction de forme qui ne change le sens d'aucune règle (1.0 → 1.1).
-3. `X` augmente, et `Y` repart à 0, pour toute modification qui change le sens d'une règle, d'un invariant, d'un paramètre ou d'un critère (1.1 → 2.0).
+2. `Y` augmente pour une correction de forme qui ne change le sens de rien (1.0 → 1.1).
+3. `X` augmente, et `Y` repart à 0, pour toute modification qui change le sens d'une règle, d'un chiffre ou d'un point de la liste de contrôle (1.1 → 2.0).
 4. `registres/CHANGELOG.md` consigne chaque étape validée, une entrée par étape, en bas : « ## E00NN », puis « [JJ/MM/AAAA] — DOMAINE — décision ». Toute entrée qui modifie une section dont d'autres dépendent porte une liste « À vérifier », cochée au fur et à mesure.
 
-### 2.5 En-tête standard
+### 2.6 En-tête standard
 
-Chaque section commence, après son titre, par : Section ; Titre (celui du plan) ; Fichier ; Version ; Statut ; Date de validation (ou « — ») ; Dépend de (sections, chacune avec la version lue, ou « — ») ; Référencé par (lu dans `generes/MATRICE-DEPENDANCES.md`) ; Invariants référencés (ou « aucun ») ; Points ouverts traités (points du plan assignés à la section, ou « aucun »). Modèle : l'en-tête de ce fichier.
+Chaque section commence, après son titre, par ces lignes, dans cet ordre. Modèle : l'en-tête de ce fichier.
 
-### 2.6 Statuts
+- Section ;
+- Titre (celui du plan) ;
+- Fichier ;
+- Version ;
+- Statut ;
+- Date de validation (ou « — ») ;
+- Dépend de : les sections que le plan indique, chacune avec la version lue, sous la forme « 01 (v1.0) » (ou « — ») ;
+- Référencé par : lu dans `generes/MATRICE-DEPENDANCES.md` ;
+- Invariants référencés : toujours « aucun » ;
+- Points ouverts traités : les points du plan assignés à la section (ou « aucun »).
+
+La présente section s'applique à toutes les autres, qu'elles la citent ou non dans « Dépend de ».
+
+### 2.7 Statuts
 
 | Statut | Sens |
 |---|---|
 | À RÉDIGER | La section n'existe pas encore. |
 | EN COURS | En rédaction ou en révision (la date de validation reste celle de la dernière validation). |
 | VALIDÉE | Validée par le pilotage ; date de validation renseignée. |
-| À REVÉRIFIER | Une section dont elle dépend, ou un invariant qu'elle cite, a changé de sens. |
+| À REVÉRIFIER | Une section dont elle dépend a changé de sens. |
 
-### 2.7 Dépendances et renvois
+### 2.8 Dépendances et renvois
 
 1. Une section **dépend** d'une autre quand elle s'appuie sur son contenu ; celle-ci doit être validée avant.
 2. Une section ne dépend jamais d'une section placée après elle.
 3. Un **renvoi de navigation** vers une section ultérieure s'écrit « traité en section NN » ; il ne crée aucune dépendance.
 4. Un renvoi vers une règle d'une section antérieure cite son identifiant (« REG-NN-xx »), sinon « (règle : section NN) ».
 
-### 2.8 Invariants [si le projet en a]
-
-1. La section [07] est le registre unique des invariants (INV-xx) : des vérités toujours vraies, chacune avec sa section d'origine, sa portée, son moment de vérification et un exemple.
-2. Un invariant découvert ailleurs n'y est pas défini : il est signalé « ⚠️ À NOTER POUR AUTRE SECTION : [07] Invariants », puis ajouté par une conversation dédiée.
-3. Une modification d'invariant se propage aux sections qui le citent (colonne « Cité par » de l'index généré).
-
 ### 2.9 Structures obligatoires
 
-Chaque section suit la structure de sa catégorie, dans l'ordre. Ses points ouverts sont regroupés dans une rubrique finale « Points ouverts ».
+Chaque section suit la structure de sa catégorie, dans l'ordre. Ses points ouverts sont regroupés dans une rubrique finale « Points ouverts » (« Aucun. » s'il n'y en a pas).
 
 | Sections | Structure |
 |---|---|
-| 00 | Objet → conventions numérotées → modèles → exemples. |
-| [fonctionnelles] | Objectif → données d'entrée → règles (REG) → résultats attendus → cas d'erreur → critères d'acceptation (CA). |
-| [interface] | Objectif → zones de l'écran → comportements (renvoi aux règles) → états et erreurs → critères. |
-| [chapitre de document] | Objet du chapitre → contenu → ce que le lecteur doit retenir → liste de contrôle. |
-| [glossaire] | Par terme : définition → termes à ne pas employer → section de référence. |
+| 00 | Objet → conventions numérotées → modèles → exemples → points ouverts. |
+| 01 à 12 (chapitres) | Objet du chapitre → contenu → ce que le lecteur doit retenir → liste de contrôle → points ouverts. |
 
-### 2.10 Préfixes d'identifiants
+La liste de contrôle tient lieu de critères d'acceptation : chaque point se vérifie par oui ou non et cite, entre parenthèses, les règles qu'il vérifie quand il y en a.
 
-| Préfixe | Objet | Section | Forme |
-|---|---|---|---|
-| REG | Règle | toute section | REG-NN-xx |
-| CA | Critère d'acceptation | toute section | CA-NN-xx |
-| PO | Point ouvert | toute section | PO-NN-xx |
-| INV | Invariant | [07] | INV-xx |
-| [autres préfixes : voir `ADAPTER.md`, §3] | [selon le projet] | [section propriétaire] | [PRE-xx] |
+### 2.10 Identifiants
+
+| Préfixe | Objet | Forme |
+|---|---|---|
+| REG | Règle | REG-NN-xx |
+| PO | Point ouvert | PO-NN-xx |
 
 1. `NN` : numéro de la section ; `xx` : numéro d'ordre sur deux chiffres (trois au-delà de 99).
 2. Un identifiant retiré n'est jamais réutilisé.
-3. La liste des préfixes est aussi déclarée dans `outils/config.json`, pour le script de contrôle.
-4. Un identifiant se **définit** en gras en début de puce, de titre ou de cellule de tableau (« - **REG-NN-01 — Titre.** … ») ; une simple citation ne se met jamais en gras à cet endroit.
+3. Un identifiant se **définit** en gras en début de puce, de titre ou de cellule de tableau ; une simple citation ne se met jamais en gras à cet endroit.
 
 ### 2.11 Version livrable
 
-1. Le corps des sections ne porte aucune trace d'historique ni d'origine des décisions (date d'ajout, « issu du cadrage », ancienne formulation) : l'historique vit dans le journal.
-2. À la livraison, on retire de chaque section l'en-tête et la rubrique « Points ouverts », qui doit être vide, et de la 00 ses conventions de fabrication.
-
-### 2.12 Critères d'acceptation [si le projet se vérifie par critères]
-
-1. Chaque critère porte un identifiant CA-NN-xx et cite entre parenthèses les règles qu'il vérifie.
-2. Trois temps : « Étant donné » (situation), « Quand » (action), « Alors » (résultat vérifiable par oui ou non) ; « Et » ajoute une étape.
-3. Un critère vérifie un seul comportement, en trois à cinq étapes.
-4. Toute règle de calcul a au moins un critère suivi d'un tableau « entrées → résultat attendu », avec au moins un cas limite.
-
-### 2.13 Jeu de référence
-
-1. Un jeu d'exemple commun ([personnes, objets, chiffres]) est décrit une seule fois, en 3.3.
-2. Les critères et exemples de toutes les sections le reprennent en désignant ses éléments par leur rôle, sans les redécrire.
-3. Il est illustratif : il ne fige aucune règle.
-4. Un élément dont un seul critère a besoin est décrit dans ce critère, comme créé par lui, jamais présenté comme un élément du jeu.
+1. Le corps des sections ne porte aucune trace d'historique ni d'origine des décisions (date d'ajout, « issu du cadrage », ancienne formulation) : l'historique vit dans le journal. La source d'une donnée constatée n'est pas une trace d'historique.
+2. La version remise n'a ni historique, ni en-têtes, ni points ouverts : les rubriques « Points ouverts », alors vides, sont retirées.
+3. De la présente section, elle ne garde que les règles d'écriture des montants et des chiffres (2.2) et les mots employés (2.3).
 
 ## 3. Modèles
 
-### 3.1 Identifiants
+### 3.1 Identifiants et liste de contrôle
 
 - **REG-NN-01 — Titre court.** Énoncé de la règle.
-- **CA-NN-01** (REG-NN-01)
-  - Étant donné …
-  - Quand …
-  - Alors …
 - **PO-NN-01 — Question.** Ce qui n'est pas tranché, pourquoi, et qui le tranchera.
 
-### 3.2 Paramètre [si le projet a des réglages]
+Point de liste de contrôle : « - [ ] Chaque prix précise HT ou TTC et son unité (REG-NN-01). »
 
-- **Nom du paramètre** : type (unité), valeur par défaut, portée, daté ou non.
+### 3.2 Chapitre
 
-### 3.3 Jeu de référence
+- `## 1. Objet du chapitre`
+- `## 2. Contenu`
+- `## 3. Ce que le lecteur doit retenir`
+- `## 4. Liste de contrôle`
+- `## 5. Points ouverts`
 
-[À décrire au démarrage : chaque élément avec son rôle (« l'utilisateur principal », « l'élément principal », « le personnage principal »), ses caractéristiques utiles aux exemples.]
+### 3.3 Jeu d'exemples commun
+
+Les exemples de toutes les sections désignent ces personnes par leur rôle, sans les redécrire. Le frère et l'utilisateur sont réels (convention 2.3). Les clients ci-dessous sont **fictifs** : ils ne prouvent aucune demande et ne fixent aucune règle.
+
+| Rôle | Ce qu'il vient chercher |
+|---|---|
+| Le particulier débutant | Apprendre à se servir des machines pour un premier meuble. |
+| Le professionnel | Utiliser ponctuellement une machine ou commander une découpe. |
+| L'artisan à l'année | Un emplacement, du stockage et les machines, toute l'année. |
+| Le groupe de musique | La salle de répétition. |
+| L'entreprise | Privatiser l'atelier pour son équipe. |
+
+Un élément dont un seul exemple a besoin est décrit dans cet exemple, jamais présenté comme un élément du jeu.
 
 ## 4. Exemples
 
-[Un exemple de dépendance et de renvoi, un exemple de montée de version, tirés du projet.]
+**Dépendance.** La section 03 s'appuie sur les sections 01 et 02 : son en-tête porte « Dépend de : 01 (vX.Y), 02 (vX.Y) », avec les versions lues.
+
+**Renvoi.** La section 03 évoque le seuil de recettes à atteindre : elle écrit « traité en section 08 », sans en dépendre.
+
+**Version.** Corriger une faute dans la section 02 la fait passer de 1.0 à 1.1. Changer les clients prioritaires qu'elle désigne la fait passer à 2.0, et les sections qui dépendent d'elle sont à revérifier.
+
+**Montant.** « Accès à l'atelier : … € TTC de l'heure (hypothèse moyenne). »
+
+## 5. Points ouverts
+
+Aucun.
