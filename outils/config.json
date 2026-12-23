@@ -1,0 +1,22 @@
+{
+  "_aide": "Préfixes d'identifiants du projet (00-conventions, 2.10). 'section' : numéro de la section propriétaire pour un préfixe sans numéro de section (INV-xx), ou null pour un préfixe numéroté par section (REG-NN-xx). À adapter à la fin du cadrage, quand le plan existe. 'citations_avant' : true pour un projet aux sections indépendantes (recettes, chapitres) qui se citent librement par identifiant. Tous les fichiers .md de constitution/ sont protégés par empreinte.",
+  "prefixes": {
+    "REG": {
+      "objet": "Règle",
+      "section": null
+    },
+    "CA": {
+      "objet": "Critère d'acceptation",
+      "section": null
+    },
+    "PO": {
+      "objet": "Point ouvert",
+      "section": null
+    },
+    "INV": {
+      "objet": "Invariant",
+      "section": "07"
+    }
+  },
+  "citations_avant": false
+}

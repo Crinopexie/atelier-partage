@@ -1,0 +1,11 @@
+# CHANGELOG — Atelier partagé
+
+- Une entrée par étape validée, ajoutée en bas, numérotée à la suite (E0001, E0002…) : vérifier le dernier numéro avant d'écrire (`grep -c "^## E"`).
+- Forme : « ## E00NN », puis « [JJ/MM/AAAA] — DOMAINE — décision prise ». Domaines : CADRAGE, PLAN, SECTION NN, PILOTAGE, CONSEIL, RÉALISATION.
+- Toute entrée qui modifie une section dont d'autres dépendent porte une liste « À vérifier », cochée (`- [x]`) au fur et à mesure de la propagation.
+
+---
+
+## E0001
+
+[23/12/2026] — CADRAGE — Démarrage du projet : dépôt créé depuis la méthode (`Crinopexie/methode-projets`), réglage standard, mené sobrement (abonnement Claude Pro : peu d'agents en parallèle).
