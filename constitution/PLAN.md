@@ -1,10 +1,11 @@
-# Atelier partagé : plan (v0.1)
+# Atelier partagé : plan (v1.0)
 
-**Statut** : brouillon (devient « version définitive » après l'audit du cadrage). Plan accepté par l'utilisateur le 23/12/2026. Partie de la constitution : modifié ensuite seulement par le conseil, avec une ligne « Motif : ».
+**Statut** : version définitive après l'audit du cadrage. Plan accepté par l'utilisateur le 23/12/2026. Partie de la constitution : modifié ensuite seulement par le conseil, avec une ligne « Motif : ».
 
 **Historique**
 
 - v0.1 (23/12/2026) : premier plan, issu du cadrage.
+- v1.0 (23/12/2026) : corrections de l'audit.
 
 ## Principes de découpage
 
@@ -71,5 +72,6 @@ La section 12 reprend les autres en synthèse, sans règle nouvelle (exception �
 | 05 | Deux niveaux d'équipement (minimum, complet) ; stockage de l'artisan ; toilettes pour la salle de répétition sans passer par les bureaux privés |
 | 06 | Semaine type ; règle en cas d'absence du frère ; soirées au-delà des deux soirs de départ |
 | 07 | Forme juridique, comparée sur un cas type chiffré (loyer, coût de l'emploi, TVA, impôts) |
+| 05 | Demander à l'utilisateur le plafond d'investissement avant de choisir les machines ; inventaire du matériel avec propriétaire |
 | 09 | Plafond d'investissement personnel |
 | 11 | Place d'un éventuel pôle métal |

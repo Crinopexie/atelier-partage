@@ -94,7 +94,7 @@ Chaque section suit la structure de sa catégorie, dans l'ordre. Ses points ouve
 1. `NN` : numéro de la section ; `xx` : numéro d'ordre sur deux chiffres (trois au-delà de 99).
 2. Un identifiant retiré n'est jamais réutilisé.
 3. La liste des préfixes est aussi déclarée dans `outils/config.json`, pour le script de contrôle.
-4. Un identifiant se **définit** en gras en début de puce, de titre ou de cellule de tableau (« - **REG-10-01 — Titre.** … ») ; une simple citation ne se met jamais en gras à cet endroit.
+4. Un identifiant se **définit** en gras en début de puce, de titre ou de cellule de tableau (« - **REG-NN-01 — Titre.** … ») ; une simple citation ne se met jamais en gras à cet endroit.
 
 ### 2.11 Version livrable
 

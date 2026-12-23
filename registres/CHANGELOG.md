@@ -21,3 +21,7 @@
 ## E0004
 
 [23/12/2026] — CADRAGE — Réponses après audit : passage du frère par paliers, présence obligatoire sauf pour l'utilisateur, critère de juin à la moitié du loyer.
+
+## E0005
+
+[23/12/2026] — CADRAGE — Constitution définitive (plan v1.0) et empreintes. Facturation par la structure de l'atelier ; budget et propriété des machines à traiter plus tard.

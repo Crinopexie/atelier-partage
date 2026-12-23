@@ -38,6 +38,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 ### 05. Aménagement et machines
 
+- Les machines actuelles appartiennent en partie à l'association, à un ami, aux deux frères à titre personnel et à la SARL ; la régularisation se fera en temps voulu.
 - Matériel présent : électroportatif, scie sur table DeWalt, dégauchisseuse-raboteuse DeWalt, défonceuse Triton sous table, scie radiale DeWalt DWS780, aspirateur de chantier Fein, compresseur triphasé 500 L (sans réseau d'air), CNC faite maison peu fonctionnelle. Ni aspiration centralisée ni filtration d'air.
 - La mezzanine sert au stockage des deux frères ; les bureaux comprennent leurs bureaux, une cuisine partagée, une douche et des toilettes.
 - La salle de répétition, dans la partie bureaux, est louable à de petits groupes (pas d'enregistrement) et accessible sans les deux frères (accès des portes commandé à distance). Sa cohabitation avec l'atelier est réglée.
@@ -57,6 +58,10 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 - Ouvert : association existante transformée, nouvelle association ou société. Comparaison avec des chiffres avant de trancher.
 - Les deux frères sont gérants à parts égales d'une SARL de menuiserie, qui peut reprendre le bail si nécessaire.
 
+### 08. Prévisionnel
+
+- La structure qui portera l'atelier partagé facture toutes ses activités, y compris les découpes et fabrications pour des clients.
+
 ### 09. Financement
 
 - Le plafond d'investissement personnel n'est pas encore fixé.
@@ -65,5 +70,5 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 - 06 : soirées au-delà des deux soirs de départ.
 - 07 : forme juridique.
-- 09 : plafond d'investissement personnel (l'utilisateur doit faire le point).
+- 09 : plafond d'investissement personnel (à redemander à l'utilisateur avant de choisir les machines).
 - 11 : place d'un éventuel pôle métal.
