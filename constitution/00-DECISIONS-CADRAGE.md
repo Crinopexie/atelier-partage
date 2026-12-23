@@ -17,7 +17,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 ## Thème 1 : le but (23/12/2026)
 
 - Salaire visé pour le frère : 1 700 € net par mois, idéalement d'ici fin 2027. La date est indicative : ce qui compte est que le projet soit viable ; les deux frères ont des économies.
-- Critère « on continue » en juin 2027 : l'activité peut payer le loyer (1 680 € TTC par mois) et le salaire du frère. (À préciser, voir Points non tranchés.)
+- Critère « on continue » en juin 2027 : l'activité peut payer le loyer (1 680 € TTC par mois) et le salaire du frère. Précisé le 23/12/2026 : en juin 2027, des preuves (inscriptions avec acompte, premiers cours vendus, artisans engagés) et le loyer en bonne partie couvert ; fin 2027, loyer et salaire couverts.
 - Le métal n'est pas prioritaire.
 - Le frère pose aujourd'hui des cuisines ; il garde son activité dans la SARL tant que l'atelier partagé (AP) ne demande pas un temps plein, puis basculerait à 100 % sur l'AP si le projet fonctionne. L'utilisateur est en soutien.
 - Clients prioritaires (particuliers ou professionnels) : l'étude de marché le dira.
@@ -26,7 +26,7 @@ Ce document rassemble les décisions de fond prises au cadrage, rangées sous la
 
 ## Points non tranchés
 
-- Ce que « on continue » exige exactement en juin 2027 : revenus réellement encaissés, ou preuves que le projet les atteindra.
+- Plafond d'investissement personnel : l'utilisateur doit faire le point.
 
 - Forme juridique.
 - Pôle métal.
