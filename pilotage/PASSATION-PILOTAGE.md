@@ -12,20 +12,19 @@ Tu es la conversation de pilotage du projet Atelier partagé, version vNN. Tu ne
 
 ## 1. Où tout se trouve
 
-- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0006. Aucune RV ; signalement ouvert : G001 (section 12).
+- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0007. Aucune RV ; signalements ouverts : G001 à G004 (sections 06, 08, 11, 12).
 - Briefs en cours : aucun.
 
 ## 2. Où en est le projet
 
-- Cadrage terminé et audité, empreintes enregistrées. Section 00 validée en v1.0 le 23/12/2026 ; aucune autre rédigée.
+- Cadrage terminé et audité, empreintes enregistrées. Sections 00 et 01 validées en v1.0 le 23/12/2026 ; aucune autre rédigée.
 - Plan : 13 sections (00 à 12). Chaîne critique : 01 → 12 dans l'ordre, soin particulier pour 02, 03, 04, 07, 08, 10.
 - Questions à poser en temps voulu : plafond d'investissement à deux (avant la 05) ; propriété des machines (05).
 - Non précisé par l'utilisateur : que faire si, en juin, les recettes restent sous la moitié du loyer (proposé : trois mois de délai entre un quart et la moitié ; à redemander pour la 11).
 
 ## 3. Ensuite, dans l'ordre
 
-1. 01 Le projet (Sonnet).
-2. 02 Étude de marché (Opus) : relevé préalable ; l'enquête de terrain doit commencer en janvier 2027.
+1. 02 Étude de marché (Opus) : relevé préalable ; l'enquête de terrain doit commencer en janvier 2027.
 
 ## Leçons de la vNN
 

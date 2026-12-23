@@ -4,8 +4,8 @@
 - **Titre** : Le projet
 - **Fichier** : 01-projet.md
 - **Version** : 1.0
-- **Statut** : EN COURS
-- **Date de validation** : —
+- **Statut** : VALIDÉE
+- **Date de validation** : 23/12/2026
 - **Dépend de** : 00 (v1.0)
 - **Référencé par** : 02, 03, 04, 07, 08, 11, 12
 - **Invariants référencés** : aucun

@@ -33,3 +33,11 @@
 À vérifier :
 
 - [x] Aucune autre section rédigée : rien à propager.
+
+## E0007
+
+[23/12/2026] — SECTION 01 — Le projet validé en v1.0 : point de départ, but, rôles, limites, règles REG-01-01 à REG-01-04. Signalements G002 à G004.
+
+À vérifier :
+
+- [x] Aucune section dépendante rédigée : rien à propager.
