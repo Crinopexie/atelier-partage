@@ -4,8 +4,8 @@
 - **Titre** : Étude de marché
 - **Fichier** : 02-etude-de-marche.md
 - **Version** : 1.0
-- **Statut** : EN COURS
-- **Date de validation** : —
+- **Statut** : VALIDÉE
+- **Date de validation** : 23/12/2026
 - **Dépend de** : 00 (v1.0), 01 (v1.0)
 - **Référencé par** : 03, 08, 10, 12
 - **Invariants référencés** : aucun

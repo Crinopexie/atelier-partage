@@ -41,3 +41,11 @@
 À vérifier :
 
 - [x] Aucune section dépendante rédigée : rien à propager.
+
+## E0008
+
+[23/12/2026] — SECTION 02 — Étude de marché validée en v1.0 : publics comparés, offres existantes, enquête du 4 janvier au 28 février 2027 (questionnaire, grilles, planning), règle de décision REG-02-01 à REG-02-08. Seuils acceptés par l'utilisateur, plancher de l'emplacement à l'année à 300 € HT par mois. PO-02-01 ouvert jusqu'aux résultats (v2.0). Signalements G012 à G017.
+
+À vérifier :
+
+- [x] Aucune section dépendante rédigée : rien à propager.

@@ -19,5 +19,11 @@ Points remontés par une conversation pour une autre section (« ⚠️ À NOTER
 | G009 | Pilotage v1, 23/12 | 08 | Si le montage G008 est retenu : deux comptes à prévoir (SARL et association), loyer refacturé, TVA, risque porté par la SARL si l'association ne paie pas ; vérifier que le critère de juin compte toujours des recettes de clients extérieurs et non le loyer versé par l'association. | ouvert | |
 | G010 | Pilotage v1, 23/12 | 05 | Machines à étudier si les professionnels sont retenus : au minimum plaqueuse de chants et scie à panneaux verticale (selon l'utilisateur) ; à chiffrer à part de l'équipement pour particuliers. | ouvert | |
 | G011 | Pilotage v1, 23/12 | 08 | Comparer la rentabilité d'un scénario particuliers, d'un scénario professionnels et d'un scénario mixte : investissements et besoins différents. | ouvert | |
+| G012 | Section 02 | 03, 10 | L'offre doit dire ce qui la distingue de Comme un établi (Rennes) : mêmes publics, stages, et mêmes créneaux pour les particuliers (mardi soir, jeudi soir, samedi) ; des séances pour débutants existent aussi à Rennes à 50 € au plus ou gratuitement. | ouvert | |
+| G013 | Section 02 | 03 | Aucun tarif à l'heure ni prix de découpe à façon trouvé : ces prix dépendront de l'enquête. Le plancher de 300 € HT par mois pour l'emplacement à l'année mesure un intérêt, ce n'est pas un tarif. | ouvert | |
+| G014 | Section 02 | 04 | L'avis de l'assureur conditionne toute journée portes ouvertes. | ouvert | |
+| G015 | Section 02 | 05, 08 | Si la plaqueuse de chants ou la scie à panneaux verticale ressort comme indispensable, les professionnels ne sont retenus que sous réserve de l'investissement et de la rentabilité (REG-02-05). | ouvert | |
+| G016 | Section 02 | 06 | Les horaires de départ (samedi et deux soirs), avec présence obligatoire du frère, risquent d'exclure les professionnels qui travaillent en journée ; l'enquête le mesure (REG-02-06). | ouvert | |
+| G017 | Section 02 | 08, 09 | Un fondateur de Comme un établi conseille de varier activités et sources d'aide ; prévoir un scénario sans subvention. | ouvert | |
 
 <!-- Exemple de ligne, à ne pas recopier : | G001 | Section 08, 12/01 | 10, 12 | [le point, assez précis pour être repris sans relire la source] | ouvert | | -->

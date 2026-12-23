@@ -12,20 +12,22 @@ Tu es la conversation de pilotage du projet Atelier partagé, version vNN. Tu ne
 
 ## 1. Où tout se trouve
 
-- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0007. RV-01 (permanences par des adhérents, non bloquante) ; signalements ouverts : G001 à G011 (dont G008 : montage SARL bailleresse et association, à comparer en 07).
-- Briefs en cours : 02 (rédaction v1.0, Opus), lancé le 23/12/2026 ; v2.0 prévue fin février avec les résultats de l'enquête.
+- Dépôt : `Crinopexie/atelier-partage`, branche `main`. Réglage : standard, mené sobrement (Claude Pro : peu d'agents en parallèle). Dernière entrée du CHANGELOG : E0008. RV-01 (permanences par des adhérents, non bloquante) ; signalements ouverts : G001 à G017 (dont G008 : montage SARL bailleresse et association, à comparer en 07).
+- Briefs en cours : aucun.
 
 ## 2. Où en est le projet
 
-- Cadrage terminé et audité, empreintes enregistrées. Sections 00 et 01 validées en v1.0 le 23/12/2026 ; aucune autre rédigée.
+- Cadrage terminé et audité, empreintes enregistrées. Sections 00, 01 et 02 validées en v1.0 le 23/12/2026 ; aucune autre rédigée. PO-02-01 (clients prioritaires) reste ouvert.
 - Plan : 13 sections (00 à 12). Chaîne critique : 01 → 12 dans l'ordre, soin particulier pour 02, 03, 04, 07, 08, 10.
 - Questions à poser en temps voulu : plafond d'investissement à deux (avant la 05) ; propriété des machines (05).
 - Non précisé par l'utilisateur : que faire si, en juin, les recettes restent sous la moitié du loyer (proposé : trois mois de délai entre un quart et la moitié ; à redemander pour la 11).
 
 ## 3. Ensuite, dans l'ordre
 
-1. 02 Étude de marché (Opus) : relevé préalable ; l'enquête de terrain doit commencer en janvier 2027.
+1. Enquête de terrain menée par les deux frères du 4 janvier au 28 février 2027 (outils : section 02, 2.4) ; point d'étape fin janvier. Première visite à demander : Comme un établi (Rennes).
+2. En janvier : premiers contacts avec le comptable (G007, G008), l'assureur (G005, G014) et le propriétaire (G008).
+3. Fin février : 02 en v2.0 avec les résultats (Opus), puis 03 en mars. Ne pas rédiger la 03 avant la v2.0.
 
 ## Leçons de la vNN
 
-- (aucune pour l'instant)
+- Vérifier soi-même les sources web qui comptent : le premier jet de la 02 ignorait que Comme un établi était actif et utilisait des tarifs de 2020.
