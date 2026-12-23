@@ -14,21 +14,6 @@ Demandes de modification de la constitution (`constitution/`). Personne ne la mo
 
 ---
 
-<!-- Exemple de demande, à supprimer avant la première vraie demande :
-
-## RV-01 — [Titre court de la question]
-
-- **État** : À ÉTUDIER
-- **Origine** : [conversation, date, signalement]
-- **Texte actuel** : [fichier, rubrique, citation courte]
-- **Question** : [la modification proposée, posée comme une question]
-- **Raison** : [pourquoi]
-- **Recommandation du pilotage** : [confirmer, corriger, refuser], [raison]
-- **Bloquante** : [oui : sections en attente / non]
-- **Sections touchées** : [NN, NN]
-
--->
-
 ## RV-01 — Des adhérents formés peuvent-ils assurer des permanences sans le frère ?
 
 - **État** : À ÉTUDIER
