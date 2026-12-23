@@ -25,3 +25,11 @@
 ## E0005
 
 [23/12/2026] — CADRAGE — Constitution définitive (plan v1.0) et empreintes. Facturation par la structure de l'atelier ; budget et propriété des machines à traiter plus tard.
+
+## E0006
+
+[23/12/2026] — SECTION 00 — Conventions du document validées en v1.0 : écriture des montants et des chiffres, mots employés, structure des chapitres, jeu d'exemples. Signalement G001 (section 12).
+
+À vérifier :
+
+- [x] Aucune autre section rédigée : rien à propager.

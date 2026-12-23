@@ -4,7 +4,7 @@ Généré le 23/12/2026 par `outils/generer.py` — ne pas modifier à la main :
 
 | Section | Fichier | Version | Statut | Date de validation |
 |---|---|---|---|---|
-| 00 | 00-conventions.md | 0.1 | EN COURS | — |
+| 00 | 00-conventions.md | 1.0 | VALIDÉE | 23/12/2026 |
 | 01 | 01-projet.md | — | À RÉDIGER | — |
 | 02 | 02-etude-de-marche.md | — | À RÉDIGER | — |
 | 03 | 03-offres-et-tarifs.md | — | À RÉDIGER | — |

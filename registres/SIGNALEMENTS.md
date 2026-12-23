@@ -8,5 +8,6 @@ Points remontés par une conversation pour une autre section (« ⚠️ À NOTER
 
 | N° | Origine | Sections visées | Point | Statut | Note |
 |---|---|---|---|---|---|
+| G001 | Section 00 | 12 | Les désignations « le frère » et « l'utilisateur » ne seront pas compréhensibles pour une banque ou un partenaire : choisir comment désigner les deux frères dans le dossier final. | ouvert | |
 
 <!-- Exemple de ligne, à ne pas recopier : | G001 | Section 08, 12/01 | 10, 12 | [le point, assez précis pour être repris sans relire la source] | ouvert | | -->

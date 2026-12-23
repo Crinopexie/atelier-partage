@@ -4,8 +4,8 @@
 - **Titre** : Conventions du document
 - **Fichier** : 00-conventions.md
 - **Version** : 1.0
-- **Statut** : EN COURS
-- **Date de validation** : —
+- **Statut** : VALIDÉE
+- **Date de validation** : 23/12/2026
 - **Dépend de** : —
 - **Référencé par** : toutes les sections
 - **Invariants référencés** : aucun
