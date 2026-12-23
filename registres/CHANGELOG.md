@@ -9,3 +9,7 @@
 ## E0001
 
 [23/12/2026] — CADRAGE — Démarrage du projet : dépôt créé depuis la méthode (`Crinopexie/methode-projets`), réglage standard, mené sobrement (abonnement Claude Pro : peu d'agents en parallèle).
+
+## E0002
+
+[23/12/2026] — CADRAGE — Décisions de cadrage et plan en 13 sections (00 à 12) acceptés par l'utilisateur ; audit à faire.
